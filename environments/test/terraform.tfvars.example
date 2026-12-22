@@ -1,0 +1,7 @@
+aws_region          = "ap-south-1"
+client_name         = "client-b"
+environment         = "test"
+vpc_cidr            = "10.20.0.0/16"
+public_subnet_cidr  = "10.20.1.0/24"
+private_subnet_cidr = "10.20.2.0/24"
+availability_zone   = "ap-south-1a"

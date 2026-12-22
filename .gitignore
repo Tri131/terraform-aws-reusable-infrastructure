@@ -1,0 +1,31 @@
+# Terraform cache
+**/.terraform/
+**/.terraform-old/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Terraform plan files
+*.tfplan
+tfplan
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# AWS credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
